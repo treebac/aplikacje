@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fryz - polityka prywatności</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap">
+<style>
+/* Layout: one calm reading column, apps listed as a compact table, PL first then EN */
+:root{
+  --bg:#FBF9F4; --fg:#26213A; --muted:#6B6680; --line:#E6E1D6; --accent:#6A4FE0; --chip:#EFEAFF;
+  --display:'Fredoka',ui-rounded,'Segoe UI',system-ui,sans-serif;
+  --body:'Nunito','Segoe UI',system-ui,-apple-system,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#17151F;--fg:#ECE9F5;--muted:#A49FB8;--line:#2E2A3C;--accent:#A895FF;--chip:#272241;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17151F;--fg:#ECE9F5;--muted:#A49FB8;--line:#2E2A3C;--accent:#A895FF;--chip:#272241;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 64px}
+main{max-width:42rem;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+h1,h2{font-family:var(--display);font-weight:600;text-wrap:balance;line-height:1.2;margin:0}
+h1{font-size:2rem}
+h2{font-size:1.25rem;color:var(--accent)}
+p,ul{margin:0}
+section{display:flex;flex-direction:column;gap:10px}
+.meta{color:var(--muted);font-size:.9rem}
+.lang{display:inline-block;font:600 .72rem/1 var(--body);letter-spacing:.08em;text-transform:uppercase;background:var(--chip);color:var(--accent);padding:6px 10px;border-radius:999px;align-self:flex-start}
+.key{border-left:3px solid var(--accent);padding:4px 0 4px 14px;font-weight:600}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700;color:var(--muted);font-size:.8rem;letter-spacing:.05em;text-transform:uppercase}
+code{font-size:.85rem;color:var(--muted)}
+ul{padding-left:1.2rem;display:flex;flex-direction:column;gap:6px}
+hr{border:0;border-top:1px solid var(--line);margin:8px 0;width:100%}
+.mail{font-weight:700;user-select:all}
+</style>
+
+</head>
+<body>
+<main>
+  <header style="display:flex;flex-direction:column;gap:8px">
+    <span class="lang">Polski</span>
+    <h1>Polityka prywatności - Fryz</h1>
+    <p class="meta">Aplikacja Fryz (<code>pl.treebee.fryz</code>) · wydawca: TreeBee (Marcin Trębacz) · obowiązuje od 5 grudnia 2026</p>
+  </header>
+
+  <section>
+    <p class="key">Fryz nie zbiera, nie wysyła i nie udostępnia żadnych danych osobowych. Twoje zdjęcie nie opuszcza telefonu.</p>
+    <p>Fryz dobiera fryzurę i kolor włosów na podstawie zdjęcia twarzy i kilku odpowiedzi o włosach. Całe przetwarzanie odbywa się w telefonie. Aplikacja nie ma uprawnienia dostępu do internetu, więc technicznie nie może niczego wysłać.</p>
+  </section>
+
+  <section>
+    <h2>Zdjęcie i analiza twarzy</h2>
+    <ul>
+      <li>Zdjęcie robisz aparatem w aplikacji albo wybierasz z galerii. Aplikacja dostaje tylko to jedno wybrane zdjęcie - nie ma dostępu do reszty galerii.</li>
+      <li>Na zdjęciu aplikacja wyznacza punkty twarzy, obrys włosów i sylwetki, żeby oszacować kształt twarzy, kolory i dopasować podgląd fryzur. Robią to modele działające w telefonie.</li>
+      <li>Te pomiary służą wyłącznie do podglądu i rekomendacji. Nie służą do rozpoznawania ani identyfikowania osób i nie tworzą wzorca biometrycznego, który byłby gdziekolwiek przekazywany.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Co jest zapisywane i gdzie</h2>
+    <ul>
+      <li>W pamięci aplikacji na telefonie zapisywane są: przycięte zdjęcie, jego wersja robocza do przymiarki, odpowiedzi o włosach, wybrane fryzury i kolory, ulubione, historia przymiarek i ustawienia.</li>
+      <li>Dane nie trafiają do kopii zapasowej w chmurze ani na żaden serwer.</li>
+      <li>Przycisk „Usuń wszystkie dane” w ustawieniach albo odinstalowanie aplikacji kasuje wszystko.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Czego nie ma w aplikacji</h2>
+    <ul>
+      <li>Brak kont użytkowników i logowania.</li>
+      <li>Brak reklam, analityki, śledzenia i bibliotek przesyłających dane.</li>
+      <li>Brak zakupów w aplikacji.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Uprawnienia</h2>
+    <ul>
+      <li>Aparat - tylko do zrobienia zdjęcia twarzy, gdy wybierzesz tę opcję. Możesz odmówić i wczytać zdjęcie z galerii.</li>
+      <li>Aplikacja nie korzysta z internetu, mikrofonu, lokalizacji ani kontaktów.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Udostępnianie</h2>
+    <p>Kartę dla fryzjera (tekst lub PDF) możesz sam wysłać przez systemowe okno udostępniania. Dzieje się to tylko po Twoim dotknięciu przycisku, a o odbiorcy decydujesz Ty. Jeśli aplikacja nieoczekiwanie się zamknie, przy następnym uruchomieniu pokaże techniczny raport błędu - zostaje on w telefonie, chyba że sam go skopiujesz lub wyślesz.</p>
+  </section>
+
+  <section>
+    <h2>Dzieci</h2>
+    <p>Aplikacja jest przeznaczona dla osób dorosłych. Tryb dla dziecka włącza dorosły opiekun i potwierdza to w aplikacji. Zdjęcie dziecka jest traktowane tak samo jak każde inne: zostaje wyłącznie w telefonie.</p>
+  </section>
+
+  <section>
+    <h2>Kontakt</h2>
+    <p>Wydawca: <b>TreeBee</b> (Marcin Trębacz) · <span class="mail">trebacz.office@gmail.com</span></p>
+    <p class="meta">O zmianach tej polityki poinformujemy na tej stronie, aktualizując datę obowiązywania.</p>
+  </section>
+
+  <hr>
+
+  <header style="display:flex;flex-direction:column;gap:8px">
+    <span class="lang">English</span>
+    <h1>Privacy Policy - Fryz</h1>
+    <p class="meta">Fryz app (<code>pl.treebee.fryz</code>) · publisher: TreeBee (Marcin Trębacz) · effective 5 December 2026</p>
+  </header>
+
+  <section>
+    <p class="key">Fryz does not collect, transmit or share any personal data. Your photo never leaves your phone.</p>
+    <p>Fryz suggests hairstyles and hair colours based on a photo of your face and a few answers about your hair. All processing happens on the device. The app does not have the internet permission, so it is technically unable to send anything.</p>
+    <ul>
+      <li><b>Photo and face analysis.</b> You take a photo with the in-app camera or pick one from your gallery; the app receives only that single photo. On-device models locate facial landmarks and the outline of hair and body to estimate face shape and colours and to fit the hairstyle preview. These measurements are used only for the preview and recommendations. They are not used to recognise or identify anyone and are never transmitted.</li>
+      <li><b>What is stored.</b> The cropped photo, a working copy used for the try-on, your answers, chosen styles and colours, favourites, try-on history and settings are stored only in the app's private storage on the phone. They are excluded from cloud backup. “Usuń wszystkie dane” (Delete all data) in Settings, or uninstalling the app, deletes everything.</li>
+      <li><b>What the app does not have.</b> No accounts, ads, analytics, tracking, third-party data-sending SDKs or in-app purchases.</li>
+      <li><b>Permissions.</b> Camera - only to take the face photo when you choose that option; you can decline and pick a photo from the gallery instead. No internet, microphone, location or contacts access.</li>
+      <li><b>Sharing.</b> You can send the hairdresser card (text or PDF) yourself through the system share sheet; this happens only when you tap the button and you choose the recipient. If the app closes unexpectedly, a technical error report is shown on next launch and stays on the phone unless you copy or send it yourself.</li>
+      <li><b>Children.</b> The app is intended for adults. Child mode is enabled and confirmed by an adult guardian. A child's photo is treated like any other: it stays on the phone only.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Publisher: <b>TreeBee</b> (Marcin Trębacz) · <span class="mail">trebacz.office@gmail.com</span></p>
+    <p class="meta">Changes to this policy will be published on this page with an updated effective date.</p>
+  </section>
+</main>
+</body>
+</html>
